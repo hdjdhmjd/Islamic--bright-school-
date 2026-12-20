@@ -1,0 +1,6 @@
+MONGODB_URI=mongodb+srv://mdsajidulhaque123_db_user:school1234@cluster0.cusukit.mongodb.net/primary_school?retryWrites=true&w=majority
+
+CLOUDINARY_CLOUD_NAME=xst2rnq0
+CLOUDINARY_API_KEY=262466169391834
+CLOUDINARY_API_SECRET=2rNtjv86E0Xd9swFzh65Bh66hqM
+ADMIN_PIN=2026
